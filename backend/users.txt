@@ -1,0 +1,12 @@
+{
+    "users": [
+        {
+            "email": "a@b.com",
+            "name": "Rishbh"
+        },
+        {
+            "email": "bajpai.rishabh1018@gmail.com",
+            "name": "Rishabh Bajpai"
+        }
+    ]
+}
